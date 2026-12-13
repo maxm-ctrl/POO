@@ -1,0 +1,40 @@
+PROJETO FINAL DE POO - InfoWeb 2V (2026.2)
+Grupo 6: Cooperativa de Artesanato - Cooperativa Mãos do Potengi
+Professora: Fernanda Lígia
+
+Alunos:
+  1. Ângelo Max Ananias de Moura  
+  20251181110009
+  2. ANA PAULA OLIVEIRA DA SILVA 
+  20251181110015
+  3. Lara Yasmin da Silva Cunha 
+  20251181110001
+
+EXECUÇÃO NO TERMINAL
+  python -m venv .venv
+  .venv\Scripts\activate
+  pip install -r requirements.txt
+  python main.py
+
+ESTRUTURA
+  modelo/excecoes.py     
+  modelo/peca.py         
+  modelo/venda.py        
+  modelo/cooperativa.py  
+  telas/janela_cooperativa.ui   
+  imagens/logo.png       
+  main.py               
+  teste_modelo.py       
+ARQUIVOS QUE VÃO SER CRIADOS NO USO
+  pecas.txt   
+  vendas.txt  
+
+use isso aqui no terminal para testar:
+
+                 |
+                \/
+
+python teste_modelo.py
+
+                /\
+                 |
